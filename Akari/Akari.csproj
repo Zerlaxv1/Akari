@@ -26,7 +26,5 @@
         </PackageReference>
         <PackageReference Include="Avalonia.ReactiveUI" Version="11.3.2" />
         <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
-        <PackageReference Include="ReactiveUI" Version="22.2.1" />
-        <PackageReference Include="ReactiveUI.Validation" Version="6.0.5" />
     </ItemGroup>
 </Project>
